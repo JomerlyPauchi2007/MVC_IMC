@@ -1,0 +1,7 @@
+ec\edu\espoch\javafxmvc_imc\modelo\interfaz\InterfazOperacion.class
+module-info.class
+ec\edu\espoch\javafxmvc_imc\controlador\interfaz\InterfazPrincipalController.class
+ec\edu\espoch\javafxmvc_imc\App.class
+ec\edu\espoch\javafxmvc_imc\controlador\modelo\ControladorModelo.class
+ec\edu\espoch\javafxmvc_imc\modelo\objeto\Operacion.class
+ec\edu\espoch\javafxmvc_imc\modelo\implementacion\Operaciones.class

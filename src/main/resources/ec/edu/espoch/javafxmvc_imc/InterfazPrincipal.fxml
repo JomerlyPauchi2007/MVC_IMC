@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane id="AnchorPane" prefHeight="560.0" prefWidth="650.0" styleClass="mainFxmlClass" xmlns="http://javafx.com" xmlns:fx="http://javafx.com" fx:controller="ec.edu.espoch.javafxmvc_imc.controlador.interfaz.InterfazPrincipalController">
+    <stylesheets>
+        <URL value="@interfazprincipal.css" />
+    </stylesheets>
+    <children>
+        <StackPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <VBox alignment="CENTER" maxWidth="460" spacing="14" styleClass="calculator-card">
+                <padding>
+                    <Insets bottom="24" left="28" right="28" top="24" />
+                </padding>
+
+                <VBox alignment="CENTER" spacing="4">
+                    <Label styleClass="title-label" text="MVC IMC" />
+                    <Label styleClass="subtitle-label" text="Calculadora de Índice de Masa Corporal" />
+                </VBox>
+
+                <VBox spacing="10">
+                    <VBox spacing="4">
+                        <Label styleClass="input-label" text="Nombre" />
+                        <TextField fx:id="Nombre" promptText="Ej. Juan Pérez" styleClass="input-field" />
+                    </VBox>
+
+                    <HBox spacing="12">
+                        <VBox spacing="4" HBox.hgrow="ALWAYS">
+                            <Label styleClass="input-label" text="Peso (kg) - Num1" />
+                            <TextField fx:id="Num1" onAction="#Calcular" promptText="Ej. 70.5" styleClass="input-field" />
+                        </VBox>
+
+                        <VBox spacing="4" HBox.hgrow="ALWAYS">
+                            <Label styleClass="input-label" text="Altura (m) - Num2" />
+                            <TextField fx:id="Num2" onAction="#Calcular" promptText="Ej. 1.75" styleClass="input-field" />
+                        </VBox>
+                    </HBox>
+                </VBox>
+
+                <HBox alignment="CENTER" spacing="12">
+                    <Button fx:id="Calcular" maxWidth="Infinity" onAction="#Calcular" styleClass="primary-button" text="Calcular y Guardar" HBox.hgrow="ALWAYS" />
+                    <Button fx:id="Limpiar" maxWidth="Infinity" onAction="#Limpiar" styleClass="secondary-button" text="Limpiar" HBox.hgrow="ALWAYS" />
+                </HBox>
+
+                <VBox alignment="CENTER" spacing="6" styleClass="result-container">
+                    <Label styleClass="result-title" text="RESULTADO IMC" />
+                    <Label fx:id="Resultado" maxWidth="Infinity" styleClass="result-value" text="0" wrapText="true" />
+                </VBox>
+
+                <VBox spacing="4">
+                    <Label styleClass="input-label" text="Registros Guardados" />
+                    <TextArea fx:id="Historial" editable="false" prefHeight="100" promptText="Aquí aparecerán los resultados guardados..." styleClass="history-area" wrapText="true" />
+                </VBox>
+
+                <Label fx:id="Mensaje" alignment="CENTER" maxWidth="Infinity" styleClass="message-label" text="" />
+            </VBox>
+        </StackPane>
+    </children>
+</AnchorPane>
